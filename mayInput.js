@@ -13,6 +13,7 @@ function Myinput(id, type, placeholder) {
  img.alt = icounUrl.split("/").pop();
 
 
+
  wrapper.append(input,img)
 
  return wrapper

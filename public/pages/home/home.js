@@ -1,6 +1,10 @@
 import { User } from "../../../src/entities/user/model";
 import {register} from "../../../src/entities/user/api"
-import { Myinput } from "../../../src/shared/ui/mayInput";
+import { Myinput } from "../../../mayInput";
+
+const app = document.querySelector("#app")
+
+
 export function init() {
   console.log("hjhjh");
 
